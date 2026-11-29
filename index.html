@@ -12,31 +12,40 @@
 
 <nav>
   <div class="logo">Keep<span>Lean</span></div>
-  <a href="#why">Why</a>
-  <a href="privacy/index.html#en">Privacy</a>
+  <div class="nav-links">
+    <a href="privacy/index.html#en">Privacy</a>
+  </div>
 </nav>
 
+<div class="lang-nav">
+  <a href="#en" class="current" aria-current="page">English</a>
+  <a href="#zh">中文</a>
+  <a href="#fr">Français</a>
+  <a href="#es">Español</a>
+  <a href="#de">Deutsch</a>
+</div>
+
 <div class="wrap">
+
+<!-- ===== English ===== -->
+<section class="lang" id="en" lang="en">
   <div class="hero">
     <div class="kicker">For people on Ozempic, Wegovy &amp; Mounjaro</div>
     <h1>Don't just lose weight.<br>Keep your muscle.</h1>
     <p class="lede">A private GLP-1 companion that tracks your dose and your protein — so the scale moves in the right direction.</p>
     <div class="form-card">
-      <form id="waitlist" novalidate>
-        <input type="email" id="email" placeholder="you@example.com" aria-label="Email address" autocomplete="email" required>
-        <button type="submit">Join the list</button>
+      <form class="waitlist-form" novalidate
+            data-invalid="Please enter a valid email."
+            data-duplicate="You’re already on the list."
+            data-success="You’re on the list. We’ll be in touch.">
+        <input type="email" class="wl-email" placeholder="you@example.com" aria-label="Email address" autocomplete="email" required>
+        <button type="submit" class="wl-submit">Join the list</button>
       </form>
-      <div class="form-note" id="note">Early access. No spam. Unsubscribe anytime.</div>
+      <div class="form-note wl-note">Early access. No spam. Unsubscribe anytime.</div>
     </div>
   </div>
 
-  <div class="dev-panel" id="dev">
-    <div>Local signups: <b id="count">0</b></div>
-    <button type="button" id="export">Export CSV</button>
-    <div style="margin-top:8px;">Add <code>?dev=1</code> to URL to show this panel.</div>
-  </div>
-
-  <section id="why">
+  <section>
     <h2>The problem nobody talks about</h2>
     <p class="sub">GLP-1 medications work. But up to 39% of the weight lost can be lean mass — unless you protect it.</p>
     <div class="stats">
@@ -71,13 +80,284 @@
   <div class="cta-bottom">
     <h2>Be among the first.</h2>
     <div class="form-card">
-      <form id="waitlist2" novalidate>
-        <input type="email" id="email2" placeholder="you@example.com" aria-label="Email address" autocomplete="email" required>
-        <button type="submit">Join the list</button>
+      <form class="waitlist-form" novalidate
+            data-invalid="Please enter a valid email."
+            data-duplicate="You’re already on the list."
+            data-success="You’re on the list. We’ll be in touch.">
+        <input type="email" class="wl-email" placeholder="you@example.com" aria-label="Email address" autocomplete="email" required>
+        <button type="submit" class="wl-submit">Join the list</button>
       </form>
-      <div class="form-note" id="note2">Early access. No spam. Unsubscribe anytime.</div>
+      <div class="form-note wl-note">Early access. No spam. Unsubscribe anytime.</div>
     </div>
   </div>
+</section>
+
+<!-- ===== 中文 ===== -->
+<section class="lang" id="zh" lang="zh-CN">
+  <div class="hero">
+    <div class="kicker">适用于使用 Ozempic、Wegovy 与 Mounjaro 的人群</div>
+    <h1>不只是减重。<br>留住肌肉。</h1>
+    <p class="lede">一款注重隐私的 GLP-1 伴侣应用，同时记录剂量与蛋白质——让体重朝正确的方向变化。</p>
+    <div class="form-card">
+      <form class="waitlist-form" novalidate
+            data-invalid="请输入有效的电子邮箱地址。"
+            data-duplicate="你已经在名单里了。"
+            data-success="已加入名单，我们会尽快联系你。">
+        <input type="email" class="wl-email" placeholder="you@example.com" aria-label="电子邮箱" autocomplete="email" required>
+        <button type="submit" class="wl-submit">加入名单</button>
+      </form>
+      <div class="form-note wl-note">抢先体验。不发垃圾邮件。随时退订。</div>
+    </div>
+  </div>
+
+  <section>
+    <h2>几乎没人谈起的问题</h2>
+    <p class="sub">GLP-1 药物确实有效。但如果不加干预，减掉的体重中最多有 39% 可能来自肌肉。</p>
+    <div class="stats">
+      <div class="stat"><b>39%</b><span>部分试验中，减掉的体重可能来自肌肉</span></div>
+      <div class="stat"><b>50%</b><span>在一年内停止治疗——主因是副作用与难以坚持</span></div>
+      <div class="stat"><b>1600 万</b><span>2026 年美国使用 GLP-1 药物的人数</span></div>
+    </div>
+    <div class="feature" style="margin-top:36px;">
+      <h3>大多数记录工具只数你打了多少针。</h3>
+      <p>它们告诉你什么时候注射，却不告诉你蛋白质吃够没有、水分够不够、第二天的恶心是不是正常。KeepLean 把全貌放在同一屏上。</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>一个应用，三件事。</h2>
+    <p class="sub">每天不到 30 秒就能记完。</p>
+    <div class="feature"><span class="tag">剂量</span><h3>记录每一次注射，不用再开表格</h3><p>记下剂量、日期和注射部位。查看一周内的估算血药浓度，并得到智能的部位轮换提醒。</p></div>
+    <div class="feature"><span class="tag">肌肉</span><h3>为你计算的蛋白质目标</h3><p>目标根据体重计算，并随减重自动调整。一根简单的进度条告诉你当前进度——不用再和食物数据库较劲。</p></div>
+    <div class="feature"><span class="tag">隐私</span><h3>健康数据只留在你的设备上</h3><p>没有账号，没有云端，没有数据中间商。可选的 Apple 健康同步，完全由你掌控。</p></div>
+  </section>
+
+  <section>
+    <h2>价格透明</h2>
+    <p class="sub">基础功能免费。只为更深入的分析付费。</p>
+    <div class="pricing">
+      <div class="price-row"><span>免费 —— 剂量记录、部位轮换、蛋白质目标</span><b>$0</b></div>
+      <div class="price-row"><span>Plus —— 血药浓度曲线、历史记录、Apple 健康同步</span><b>$39.99/年</b></div>
+      <div class="price-row"><span>终身版 —— 全部功能，永久使用</span><b>$79.99</b></div>
+    </div>
+  </section>
+
+  <div class="cta-bottom">
+    <h2>成为最早体验的人。</h2>
+    <div class="form-card">
+      <form class="waitlist-form" novalidate
+            data-invalid="请输入有效的电子邮箱地址。"
+            data-duplicate="你已经在名单里了。"
+            data-success="已加入名单，我们会尽快联系你。">
+        <input type="email" class="wl-email" placeholder="you@example.com" aria-label="电子邮箱" autocomplete="email" required>
+        <button type="submit" class="wl-submit">加入名单</button>
+      </form>
+      <div class="form-note wl-note">抢先体验。不发垃圾邮件。随时退订。</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Français ===== -->
+<section class="lang" id="fr" lang="fr">
+  <div class="hero">
+    <div class="kicker">Pour les personnes sous Ozempic, Wegovy et Mounjaro</div>
+    <h1>Ne perdez pas seulement du poids.<br>Préservez vos muscles.</h1>
+    <p class="lede">Un compagnon GLP-1 respectueux de votre vie privée qui suit votre dose et vos protéines — pour que la balance évolue dans le bon sens.</p>
+    <div class="form-card">
+      <form class="waitlist-form" novalidate
+            data-invalid="Veuillez saisir une adresse e-mail valide."
+            data-duplicate="Vous êtes déjà inscrit."
+            data-success="Vous êtes inscrit. Nous vous contacterons bientôt.">
+        <input type="email" class="wl-email" placeholder="vous@exemple.fr" aria-label="Adresse e-mail" autocomplete="email" required>
+        <button type="submit" class="wl-submit">Rejoindre la liste</button>
+      </form>
+      <div class="form-note wl-note">Accès anticipé. Pas de spam. Désinscription à tout moment.</div>
+    </div>
+  </div>
+
+  <section>
+    <h2>Le problème dont personne ne parle</h2>
+    <p class="sub">Les médicaments GLP-1 fonctionnent. Mais jusqu'à 39 % du poids perdu peut provenir de la masse maigre — sauf si vous la protégez.</p>
+    <div class="stats">
+      <div class="stat"><b>39 %</b><span>du poids perdu peut provenir de la masse maigre dans certains essais</span></div>
+      <div class="stat"><b>50 %</b><span>arrêtent le traitement en un an — effets secondaires et observance en sont les principales raisons</span></div>
+      <div class="stat"><b>16 M</b><span>de personnes aux États-Unis sous GLP-1 en 2026</span></div>
+    </div>
+    <div class="feature" style="margin-top:36px;">
+      <h3>La plupart des outils ne comptent que vos injections.</h3>
+      <p>Ils vous disent quand vous avez injecté. Ils ne vous disent pas si vous avez mangé assez de protéines, si vous êtes hydraté, ou si cette nausée est normale au deuxième jour. KeepLean rassemble tout sur un seul écran.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Une application. Trois missions.</h2>
+    <p class="sub">Conçue pour être utilisée en moins de 30 secondes par jour.</p>
+    <div class="feature"><span class="tag">Dose</span><h3>Suivez chaque injection, sans tableur</h3><p>Notez la dose, la date et le site d'injection. Visualisez le taux estimé du médicament sur la semaine et recevez un rappel intelligent pour alterner les sites.</p></div>
+    <div class="feature"><span class="tag">Muscles</span><h3>Un objectif de protéines calculé pour vous</h3><p>Votre objectif dépend de votre poids et s'ajuste à mesure que vous maigrissez. Une simple barre de progression vous indique où vous en êtes — sans base de données d'aliments à combattre.</p></div>
+    <div class="feature"><span class="tag">Vie privée</span><h3>Vos données de santé restent sur votre appareil</h3><p>Aucun compte. Aucun cloud. Aucun courtier de données. Synchronisation Apple Santé facultative, entièrement sous votre contrôle.</p></div>
+  </section>
+
+  <section>
+    <h2>Des prix simples</h2>
+    <p class="sub">L'essentiel est gratuit. Payez seulement pour aller plus loin.</p>
+    <div class="pricing">
+      <div class="price-row"><span>Gratuit — carnet de doses, alternance des sites, objectif de protéines</span><b>0 $</b></div>
+      <div class="price-row"><span>Plus — courbe du taux, historique, synchronisation Apple Santé</span><b>39,99 $/an</b></div>
+      <div class="price-row"><span>À vie — tout, pour toujours</span><b>79,99 $</b></div>
+    </div>
+  </section>
+
+  <div class="cta-bottom">
+    <h2>Faites partie des premiers.</h2>
+    <div class="form-card">
+      <form class="waitlist-form" novalidate
+            data-invalid="Veuillez saisir une adresse e-mail valide."
+            data-duplicate="Vous êtes déjà inscrit."
+            data-success="Vous êtes inscrit. Nous vous contacterons bientôt.">
+        <input type="email" class="wl-email" placeholder="vous@exemple.fr" aria-label="Adresse e-mail" autocomplete="email" required>
+        <button type="submit" class="wl-submit">Rejoindre la liste</button>
+      </form>
+      <div class="form-note wl-note">Accès anticipé. Pas de spam. Désinscription à tout moment.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Español ===== -->
+<section class="lang" id="es" lang="es">
+  <div class="hero">
+    <div class="kicker">Para personas que usan Ozempic, Wegovy y Mounjaro</div>
+    <h1>No solo pierdas peso.<br>Conserva tu músculo.</h1>
+    <p class="lede">Un compañero GLP-1 que respeta tu privacidad: registra tu dosis y tus proteínas para que la báscula se mueva en la dirección correcta.</p>
+    <div class="form-card">
+      <form class="waitlist-form" novalidate
+            data-invalid="Introduce un correo electrónico válido."
+            data-duplicate="Ya estás en la lista."
+            data-success="Estás en la lista. Te contactaremos pronto.">
+        <input type="email" class="wl-email" placeholder="tu@ejemplo.es" aria-label="Correo electrónico" autocomplete="email" required>
+        <button type="submit" class="wl-submit">Unirme a la lista</button>
+      </form>
+      <div class="form-note wl-note">Acceso anticipado. Sin spam. Cancela cuando quieras.</div>
+    </div>
+  </div>
+
+  <section>
+    <h2>El problema del que nadie habla</h2>
+    <p class="sub">Los medicamentos GLP-1 funcionan. Pero hasta un 39 % del peso perdido puede proceder de la masa magra, salvo que la protejas.</p>
+    <div class="stats">
+      <div class="stat"><b>39 %</b><span>del peso perdido puede proceder de masa magra en algunos estudios</span></div>
+      <div class="stat"><b>50 %</b><span>abandonan el tratamiento en un año — los efectos secundarios y la adherencia son las causas principales</span></div>
+      <div class="stat"><b>16 M</b><span>personas en EE. UU. usan un GLP-1 en 2026</span></div>
+    </div>
+    <div class="feature" style="margin-top:36px;">
+      <h3>La mayoría de los registros solo cuentan tus inyecciones.</h3>
+      <p>Te dicen cuándo te inyectaste. No te dicen si comiste suficientes proteínas, si estás hidratado ni si esas náuseas son normales al segundo día. KeepLean reúne todo en una sola pantalla.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Una app. Tres tareas.</h2>
+    <p class="sub">Pensada para usarse en menos de 30 segundos al día.</p>
+    <div class="feature"><span class="tag">Dosis</span><h3>Registra cada inyección, sin hojas de cálculo</h3><p>Anota dosis, fecha y zona de inyección. Consulta el nivel estimado del fármaco durante la semana y recibe un recordatorio inteligente para rotar las zonas.</p></div>
+    <div class="feature"><span class="tag">Músculo</span><h3>Objetivo de proteínas calculado para ti</h3><p>Tu objetivo se basa en tu peso y se ajusta a medida que bajas. Una sencilla barra de progreso te muestra dónde estás, sin pelear con una base de datos de alimentos.</p></div>
+    <div class="feature"><span class="tag">Privacidad</span><h3>Tus datos de salud se quedan en tu dispositivo</h3><p>Sin cuenta. Sin nube. Sin intermediarios de datos. Sincronización opcional con Apple Salud, totalmente bajo tu control.</p></div>
+  </section>
+
+  <section>
+    <h2>Precios claros</h2>
+    <p class="sub">Lo básico es gratis. Paga solo por ir más allá.</p>
+    <div class="pricing">
+      <div class="price-row"><span>Gratis — registro de dosis, rotación de zonas, objetivo de proteínas</span><b>0 US$</b></div>
+      <div class="price-row"><span>Plus — curva del fármaco, historial, sincronización con Apple Salud</span><b>39,99 US$/año</b></div>
+      <div class="price-row"><span>De por vida — todo, para siempre</span><b>79,99 US$</b></div>
+    </div>
+  </section>
+
+  <div class="cta-bottom">
+    <h2>Sé de los primeros.</h2>
+    <div class="form-card">
+      <form class="waitlist-form" novalidate
+            data-invalid="Introduce un correo electrónico válido."
+            data-duplicate="Ya estás en la lista."
+            data-success="Estás en la lista. Te contactaremos pronto.">
+        <input type="email" class="wl-email" placeholder="tu@ejemplo.es" aria-label="Correo electrónico" autocomplete="email" required>
+        <button type="submit" class="wl-submit">Unirme a la lista</button>
+      </form>
+      <div class="form-note wl-note">Acceso anticipado. Sin spam. Cancela cuando quieras.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Deutsch ===== -->
+<section class="lang" id="de" lang="de">
+  <div class="hero">
+    <div class="kicker">Für Menschen unter Ozempic, Wegovy &amp; Mounjaro</div>
+    <h1>Nicht nur abnehmen.<br>Muskeln erhalten.</h1>
+    <p class="lede">Ein privater GLP-1-Begleiter, der Dosis und Eiweiß erfasst — damit sich die Waage in die richtige Richtung bewegt.</p>
+    <div class="form-card">
+      <form class="waitlist-form" novalidate
+            data-invalid="Bitte gib eine gültige E-Mail-Adresse ein."
+            data-duplicate="Du stehst schon auf der Liste."
+            data-success="Du stehst auf der Liste. Wir melden uns.">
+        <input type="email" class="wl-email" placeholder="du@beispiel.de" aria-label="E-Mail-Adresse" autocomplete="email" required>
+        <button type="submit" class="wl-submit">Auf die Liste</button>
+      </form>
+      <div class="form-note wl-note">Früher Zugang. Kein Spam. Jederzeit abbestellbar.</div>
+    </div>
+  </div>
+
+  <section>
+    <h2>Das Problem, über das kaum jemand spricht</h2>
+    <p class="sub">GLP-1-Medikamente wirken. Doch bis zu 39 % des abgenommenen Gewichts kann — ohne Gegenmaßnahmen — aus Muskelmasse bestehen.</p>
+    <div class="stats">
+      <div class="stat"><b>39 %</b><span>kann in manchen Studien aus Muskelmasse stammen</span></div>
+      <div class="stat"><b>50 %</b><span>beenden die Behandlung innerhalb eines Jahres — meist wegen Nebenwirkungen und Problemen bei der Einnahme</span></div>
+      <div class="stat"><b>16 Mio.</b><span>Menschen in den USA nehmen 2026 ein GLP-1-Präparat</span></div>
+    </div>
+    <div class="feature" style="margin-top:36px;">
+      <h3>Die meisten Tracker zählen nur die Spritzen.</h3>
+      <p>Sie sagen dir, wann du gespritzt hast — aber nicht, ob du genug Eiweiß gegessen hast, ob du hydriert bist oder ob die Übelkeit am zweiten Tag normal ist. KeepLean bringt das ganze Bild auf einen Bildschirm.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Eine App. Drei Aufgaben.</h2>
+    <p class="sub">Dazu gemacht, täglich unter 30 Sekunden zu brauchen.</p>
+    <div class="feature"><span class="tag">Dosis</span><h3>Jede Injektion erfassen — ohne Excel-Tabelle</h3><p>Dosis, Datum und Injektionsstelle eintragen. Sieh den geschätzten Wirkstoffspiegel über die Woche und erhalte eine smarte Erinnerung zum Stellenwechsel.</p></div>
+    <div class="feature"><span class="tag">Muskeln</span><h3>Eiweißziel, berechnet für dich</h3><p>Dein Ziel richtet sich nach deinem Gewicht und passt sich beim Abnehmen an. Ein einfacher Balken zeigt, wo du stehst — ohne lästige Lebensmitteldatenbank.</p></div>
+    <div class="feature"><span class="tag">Privatsphäre</span><h3>Deine Gesundheitsdaten bleiben auf deinem Gerät</h3><p>Kein Konto. Keine Cloud. Kein Datenhandel. Optionale Apple-Health-Synchronisierung — vollständig unter deiner Kontrolle.</p></div>
+  </section>
+
+  <section>
+    <h2>Einfache Preise</h2>
+    <p class="sub">Die Grundfunktionen sind kostenlos. Zahle nur für tiefere Einblicke.</p>
+    <div class="pricing">
+      <div class="price-row"><span>Kostenlos — Dosisprotokoll, Stellenwechsel, Eiweißziel</span><b>0 €</b></div>
+      <div class="price-row"><span>Plus — Wirkstoffkurve, Verlauf, Apple-Health-Sync</span><b>39,99 $/Jahr</b></div>
+      <div class="price-row"><span>Lifetime — alles, für immer</span><b>79,99 $</b></div>
+    </div>
+  </section>
+
+  <div class="cta-bottom">
+    <h2>Sei unter den Ersten.</h2>
+    <div class="form-card">
+      <form class="waitlist-form" novalidate
+            data-invalid="Bitte gib eine gültige E-Mail-Adresse ein."
+            data-duplicate="Du stehst schon auf der Liste."
+            data-success="Du stehst auf der Liste. Wir melden uns.">
+        <input type="email" class="wl-email" placeholder="du@beispiel.de" aria-label="E-Mail-Adresse" autocomplete="email" required>
+        <button type="submit" class="wl-submit">Auf die Liste</button>
+      </form>
+      <div class="form-note wl-note">Früher Zugang. Kein Spam. Jederzeit abbestellbar.</div>
+    </div>
+  </div>
+</section>
+
+</div>
+
+<div class="dev-panel" id="dev">
+  <div>Local signups: <b id="count">0</b></div>
+  <button type="button" id="export">Export CSV</button>
+  <div style="margin-top:8px;">Add <code>?dev=1</code> to URL to show this panel.</div>
 </div>
 
 <footer>
@@ -85,13 +365,6 @@
     <a href="privacy/index.html#en">Privacy policy</a>
     <a href="terms/index.html">Terms of use</a>
     <a href="support/index.html#en">Support</a>
-  </div>
-  <div class="footer-links lang-links">
-    <a href="index.html" class="current" aria-current="page">English</a>
-    <a href="zh/index.html">中文</a>
-    <a href="fr/index.html">Français</a>
-    <a href="es/index.html">Español</a>
-    <a href="de/index.html">Deutsch</a>
   </div>
   <p>KeepLean is a tracking tool, not medical advice. Always follow your prescriber's instructions.</p>
   <p>&copy; 2026 KeepLean</p>
@@ -101,6 +374,7 @@
 (function () {
   const ENDPOINT = ''; // 填 Formspree / Buttondown / 自建 API 地址即可接真实收集
   const KEY = 'keeplean_signups';
+  const LANGS = ['en', 'zh', 'fr', 'es', 'de'];
   const isDev = new URLSearchParams(location.search).get('dev') === '1';
   if (isDev) document.getElementById('dev').classList.add('show');
 
@@ -109,8 +383,13 @@
   function updateCount() { const el = document.getElementById('count'); if (el) el.textContent = load().length; }
   updateCount();
 
+  function currentLang() {
+    const h = (location.hash || '').replace('#', '').split('/')[0];
+    return LANGS.indexOf(h) >= 0 ? h : 'en';
+  }
+
   function track(event, extra) {
-    const payload = { event, t: Date.now(), path: location.pathname, extra: extra || {} };
+    const payload = { event, t: Date.now(), path: location.pathname, lang: currentLang(), extra: extra || {} };
     const q = new URLSearchParams(location.search);
     ['pt', 'ct'].forEach(k => { if (q.get(k)) payload[k] = q.get(k); });
     (window.__events = window.__events || []).push(payload);
@@ -118,42 +397,46 @@
     if (ENDPOINT) fetch(ENDPOINT, { method: 'POST', headers: {'Content-Type':'application/json'}, body: JSON.stringify(payload) }).catch(() => {});
   }
   track('page_view');
+  window.addEventListener('hashchange', function () { track('lang_switch'); });
 
-  function bind(formId, inputId, noteId) {
-    const form = document.getElementById(formId);
+  // 5 个语言区块各有 2 个表单，统一用类选择器绑定；提示文案从 data-* 按语言读取。
+  document.querySelectorAll('.waitlist-form').forEach(function (form) {
     form.addEventListener('submit', function (e) {
       e.preventDefault();
-      const input = document.getElementById(inputId);
-      const note = document.getElementById(noteId);
+      const card = form.parentElement;
+      const input = card.querySelector('.wl-email');
+      const note = card.querySelector('.wl-note');
       const email = input.value.trim();
+      note.className = 'form-note wl-note';
+      note.style.color = '';
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-        note.textContent = 'Please enter a valid email.';
+        note.textContent = form.dataset.invalid;
         note.style.color = '#c0392b';
-        track('email_invalid', { form: formId });
+        track('email_invalid');
         return;
       }
       const list = load();
       if (list.some(x => x.email === email)) {
-        note.innerHTML = 'You&rsquo;re already on the list.';
-        note.className = 'form-note ok';
-        track('email_duplicate', { form: formId });
+        note.textContent = form.dataset.duplicate;
+        note.className = 'form-note wl-note ok';
+        track('email_duplicate');
         return;
       }
-      list.push({ email, ts: new Date().toISOString(), pt: new URLSearchParams(location.search).get('pt') || '-' });
+      list.push({ email, ts: new Date().toISOString(), lang: currentLang(), pt: new URLSearchParams(location.search).get('pt') || '-' });
       save(list);
-      note.innerHTML = 'You&rsquo;re on the list. We&rsquo;ll be in touch.';
-      note.className = 'form-note ok';
+      note.textContent = form.dataset.success;
+      note.className = 'form-note wl-note ok';
       input.value = '';
-      track('email_submit', { form: formId });
+      track('email_submit');
     });
-  }
-  bind('waitlist', 'email', 'note');
-  bind('waitlist2', 'email2', 'note2');
+  });
 
   document.getElementById('export').addEventListener('click', function () {
     const list = load();
     if (!list.length) { alert('No signups yet.'); return; }
-    const csv = 'email,timestamp,pt\n' + list.map(x => [x.email, x.ts, x.pt].map(v => '"' + String(v).replace(/"/g, '""') + '"').join(',')).join('\n');
+    const csv = 'email,timestamp,lang,pt\n' + list.map(x =>
+      [x.email, x.ts, x.lang || '-', x.pt || '-'].map(v => '"' + String(v).replace(/"/g, '""') + '"').join(',')
+    ).join('\n');
     const a = document.createElement('a');
     a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv' }));
     a.download = 'keeplean-signups.csv';
