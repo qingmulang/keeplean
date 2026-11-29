@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KeepLean — Préservez vos muscles sous GLP-1</title>
+<meta name="description" content="Un compagnon GLP-1 privé : suivez votre dose, protégez vos muscles, gardez votre objectif de protéines en vue.">
+<link rel="icon" href="../assets/app-icon.png">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+
+<nav>
+  <a class="logo" href="../fr/index.html">Keep<span>Lean</span></a>
+  <div class="nav-links">
+    <a href="#why">Pourquoi</a>
+    <a href="../privacy/index.html#fr">Confidentialité</a>
+  </div>
+</nav>
+
+<div class="wrap">
+  <div class="hero">
+    <div class="kicker">Pour les personnes sous Ozempic, Wegovy et Mounjaro</div>
+    <h1>Ne perdez pas seulement du poids.<br>Préservez vos muscles.</h1>
+    <p class="lede">Un compagnon GLP-1 respectueux de votre vie privée qui suit votre dose et vos protéines — pour que la balance évolue dans le bon sens.</p>
+    <div class="form-card">
+      <form id="waitlist" novalidate>
+        <input type="email" id="email" placeholder="vous@exemple.fr" aria-label="Adresse e-mail" autocomplete="email" required>
+        <button type="submit">Rejoindre la liste</button>
+      </form>
+      <div class="form-note" id="note">Accès anticipé. Pas de spam. Désinscription à tout moment.</div>
+    </div>
+  </div>
+
+  <div class="dev-panel" id="dev">
+    <div>Inscriptions locales : <b id="count">0</b></div>
+    <button type="button" id="export">Exporter en CSV</button>
+    <div style="margin-top:8px;">Ajoutez <code>?dev=1</code> à l'URL pour afficher ce panneau.</div>
+  </div>
+
+  <section id="why">
+    <h2>Le problème dont personne ne parle</h2>
+    <p class="sub">Les médicaments GLP-1 fonctionnent. Mais jusqu'à 39 % du poids perdu peut provenir de la masse maigre — sauf si vous la protégez.</p>
+    <div class="stats">
+      <div class="stat"><b>39 %</b><span>du poids perdu peut provenir de la masse maigre dans certains essais</span></div>
+      <div class="stat"><b>50 %</b><span>arrêtent le traitement en un an — effets secondaires et observance en sont les principales raisons</span></div>
+      <div class="stat"><b>16 M</b><span>de personnes aux États-Unis sous GLP-1 en 2026</span></div>
+    </div>
+    <div class="feature" style="margin-top:36px;">
+      <h3>La plupart des outils ne comptent que vos injections.</h3>
+      <p>Ils vous disent quand vous avez injecté. Ils ne vous disent pas si vous avez mangé assez de protéines, si vous êtes hydraté, ou si cette nausée est normale au deuxième jour. KeepLean rassemble tout sur un seul écran.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Une application. Trois missions.</h2>
+    <p class="sub">Conçue pour être utilisée en moins de 30 secondes par jour.</p>
+    <div class="feature"><span class="tag">Dose</span><h3>Suivez chaque injection, sans tableur</h3><p>Notez la dose, la date et le site d'injection. Visualisez le taux estimé du médicament sur la semaine et recevez un rappel intelligent pour alterner les sites.</p></div>
+    <div class="feature"><span class="tag">Muscles</span><h3>Un objectif de protéines calculé pour vous</h3><p>Votre objectif dépend de votre poids et s'ajuste à mesure que vous maigrissez. Une simple barre de progression vous indique où vous en êtes — sans base de données d'aliments à combattre.</p></div>
+    <div class="feature"><span class="tag">Vie privée</span><h3>Vos données de santé restent sur votre appareil</h3><p>Aucun compte. Aucun cloud. Aucun courtier de données. Synchronisation Apple Santé facultative, entièrement sous votre contrôle.</p></div>
+  </section>
+
+  <section>
+    <h2>Des prix simples</h2>
+    <p class="sub">L'essentiel est gratuit. Payez seulement pour aller plus loin.</p>
+    <div class="pricing">
+      <div class="price-row"><span>Gratuit — carnet de doses, alternance des sites, objectif de protéines</span><b>0 $</b></div>
+      <div class="price-row"><span>Plus — courbe du taux, historique, synchronisation Apple Santé</span><b>39,99 $/an</b></div>
+      <div class="price-row"><span>À vie — tout, pour toujours</span><b>79,99 $</b></div>
+    </div>
+  </section>
+
+  <div class="cta-bottom">
+    <h2>Faites partie des premiers.</h2>
+    <div class="form-card">
+      <form id="waitlist2" novalidate>
+        <input type="email" id="email2" placeholder="vous@exemple.fr" aria-label="Adresse e-mail" autocomplete="email" required>
+        <button type="submit">Rejoindre la liste</button>
+      </form>
+      <div class="form-note" id="note2">Accès anticipé. Pas de spam. Désinscription à tout moment.</div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-links">
+    <a href="../privacy/index.html#fr">Politique de confidentialité</a>
+    <a href="../fr/terms/index.html">Conditions d'utilisation</a>
+    <a href="../support/index.html#fr">Assistance</a>
+  </div>
+  <div class="footer-links lang-links">
+    <a href="../index.html">English</a>
+    <a href="../zh/index.html">中文</a>
+    <a href="../fr/index.html" class="current" aria-current="page">Français</a>
+    <a href="../es/index.html">Español</a>
+    <a href="../de/index.html">Deutsch</a>
+  </div>
+  <p>KeepLean est un outil de suivi, pas un avis médical. Suivez toujours les instructions de votre prescripteur.</p>
+  <p>&copy; 2026 KeepLean</p>
+</footer>
+
+<script>
+(function () {
+  const ENDPOINT = '';
+  const KEY = 'keeplean_signups_fr';
+  const isDev = new URLSearchParams(location.search).get('dev') === '1';
+  if (isDev) document.getElementById('dev').classList.add('show');
+
+  function load() { try { return JSON.parse(localStorage.getItem(KEY)) || []; } catch (e) { return []; } }
+  function save(list) { localStorage.setItem(KEY, JSON.stringify(list)); updateCount(); }
+  function updateCount() { const el = document.getElementById('count'); if (el) el.textContent = load().length; }
+  updateCount();
+
+  function track(event, extra) {
+    const payload = { event, t: Date.now(), path: location.pathname, extra: extra || {} };
+    (window.__events = window.__events || []).push(payload);
+    console.log('[track]', payload);
+    if (ENDPOINT) fetch(ENDPOINT, { method: 'POST', headers: {'Content-Type':'application/json'}, body: JSON.stringify(payload) }).catch(() => {});
+  }
+  track('page_view');
+
+  function bind(formId, inputId, noteId) {
+    const form = document.getElementById(formId);
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      const input = document.getElementById(inputId);
+      const note = document.getElementById(noteId);
+      const email = input.value.trim();
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        note.textContent = 'Veuillez saisir une adresse e-mail valide.';
+        note.style.color = '#c0392b';
+        track('email_invalid', { form: formId });
+        return;
+      }
+      const list = load();
+      if (list.some(x => x.email === email)) {
+        note.innerHTML = 'Vous êtes déjà inscrit.';
+        note.className = 'form-note ok';
+        track('email_duplicate', { form: formId });
+        return;
+      }
+      list.push({ email, ts: new Date().toISOString() });
+      save(list);
+      note.innerHTML = 'Vous êtes inscrit. Nous vous contacterons bientôt.';
+      note.className = 'form-note ok';
+      input.value = '';
+      track('email_submit', { form: formId });
+    });
+  }
+  bind('waitlist', 'email', 'note');
+  bind('waitlist2', 'email2', 'note2');
+
+  document.getElementById('export').addEventListener('click', function () {
+    const list = load();
+    if (!list.length) { alert('Aucune inscription pour le moment.'); return; }
+    const csv = 'email,timestamp\n' + list.map(x => [x.email, x.ts].map(v => '"' + String(v).replace(/"/g, '""') + '"').join(',')).join('\n');
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv' }));
+    a.download = 'keeplean-signups-fr.csv';
+    a.click();
+    track('csv_export');
+  });
+})();
+</script>
+</body>
+</html>

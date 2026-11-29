@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KeepLean — Preserve muscle on GLP-1</title>
+<meta name="description" content="A private GLP-1 companion: track your dose, protect your muscle, keep your protein on target.">
+<link rel="icon" href="assets/app-icon.png">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<nav>
+  <div class="logo">Keep<span>Lean</span></div>
+  <a href="#why">Why</a>
+  <a href="privacy/index.html#en">Privacy</a>
+</nav>
+
+<div class="wrap">
+  <div class="hero">
+    <div class="kicker">For people on Ozempic, Wegovy &amp; Mounjaro</div>
+    <h1>Don't just lose weight.<br>Keep your muscle.</h1>
+    <p class="lede">A private GLP-1 companion that tracks your dose and your protein — so the scale moves in the right direction.</p>
+    <div class="form-card">
+      <form id="waitlist" novalidate>
+        <input type="email" id="email" placeholder="you@example.com" aria-label="Email address" autocomplete="email" required>
+        <button type="submit">Join the list</button>
+      </form>
+      <div class="form-note" id="note">Early access. No spam. Unsubscribe anytime.</div>
+    </div>
+  </div>
+
+  <div class="dev-panel" id="dev">
+    <div>Local signups: <b id="count">0</b></div>
+    <button type="button" id="export">Export CSV</button>
+    <div style="margin-top:8px;">Add <code>?dev=1</code> to URL to show this panel.</div>
+  </div>
+
+  <section id="why">
+    <h2>The problem nobody talks about</h2>
+    <p class="sub">GLP-1 medications work. But up to 39% of the weight lost can be lean mass — unless you protect it.</p>
+    <div class="stats">
+      <div class="stat"><b>39%</b><span>of weight lost may come from lean mass in some trials</span></div>
+      <div class="stat"><b>50%</b><span>stop treatment within a year — side effects and adherence are the main reasons</span></div>
+      <div class="stat"><b>16M</b><span>people in the US are on a GLP-1 in 2026</span></div>
+    </div>
+    <div class="feature" style="margin-top:36px;">
+      <h3>Most trackers only count your shots.</h3>
+      <p>They tell you when you injected. They don't tell you whether you ate enough protein, whether you're hydrated, or whether that nausea is normal for day two. KeepLean puts the whole picture on one screen.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>One app. Three jobs.</h2>
+    <p class="sub">Built to be used in under 30 seconds a day.</p>
+    <div class="feature"><span class="tag">Dose</span><h3>Track every injection, without the spreadsheet</h3><p>Log dose, date and injection site. See estimated drug level across the week and get a smart site-rotation reminder.</p></div>
+    <div class="feature"><span class="tag">Muscle</span><h3>Protein target, calculated for you</h3><p>Your target is based on your body weight and adjusted as you lose. A simple progress bar shows where you stand — no food database to fight with.</p></div>
+    <div class="feature"><span class="tag">Privacy</span><h3>Your health data stays on your device</h3><p>No account. No cloud. No data broker. Optional Apple Health sync, fully under your control.</p></div>
+  </section>
+
+  <section>
+    <h2>Simple pricing</h2>
+    <p class="sub">The basics are free. Pay only for deeper insight.</p>
+    <div class="pricing">
+      <div class="price-row"><span>Free — dose log, site rotation, protein target</span><b>$0</b></div>
+      <div class="price-row"><span>Plus — drug-level curve, history, Apple Health sync</span><b>$39.99/yr</b></div>
+      <div class="price-row"><span>Lifetime — everything, forever</span><b>$79.99</b></div>
+    </div>
+  </section>
+
+  <div class="cta-bottom">
+    <h2>Be among the first.</h2>
+    <div class="form-card">
+      <form id="waitlist2" novalidate>
+        <input type="email" id="email2" placeholder="you@example.com" aria-label="Email address" autocomplete="email" required>
+        <button type="submit">Join the list</button>
+      </form>
+      <div class="form-note" id="note2">Early access. No spam. Unsubscribe anytime.</div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-links">
+    <a href="privacy/index.html#en">Privacy policy</a>
+    <a href="terms/index.html">Terms of use</a>
+    <a href="support/index.html#en">Support</a>
+  </div>
+  <div class="footer-links lang-links">
+    <a href="index.html" class="current" aria-current="page">English</a>
+    <a href="zh/index.html">中文</a>
+    <a href="fr/index.html">Français</a>
+    <a href="es/index.html">Español</a>
+    <a href="de/index.html">Deutsch</a>
+  </div>
+  <p>KeepLean is a tracking tool, not medical advice. Always follow your prescriber's instructions.</p>
+  <p>&copy; 2026 KeepLean</p>
+</footer>
+
+<script>
+(function () {
+  const ENDPOINT = ''; // 填 Formspree / Buttondown / 自建 API 地址即可接真实收集
+  const KEY = 'keeplean_signups';
+  const isDev = new URLSearchParams(location.search).get('dev') === '1';
+  if (isDev) document.getElementById('dev').classList.add('show');
+
+  function load() { try { return JSON.parse(localStorage.getItem(KEY)) || []; } catch (e) { return []; } }
+  function save(list) { localStorage.setItem(KEY, JSON.stringify(list)); updateCount(); }
+  function updateCount() { const el = document.getElementById('count'); if (el) el.textContent = load().length; }
+  updateCount();
+
+  function track(event, extra) {
+    const payload = { event, t: Date.now(), path: location.pathname, extra: extra || {} };
+    const q = new URLSearchParams(location.search);
+    ['pt', 'ct'].forEach(k => { if (q.get(k)) payload[k] = q.get(k); });
+    (window.__events = window.__events || []).push(payload);
+    console.log('[track]', payload);
+    if (ENDPOINT) fetch(ENDPOINT, { method: 'POST', headers: {'Content-Type':'application/json'}, body: JSON.stringify(payload) }).catch(() => {});
+  }
+  track('page_view');
+
+  function bind(formId, inputId, noteId) {
+    const form = document.getElementById(formId);
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      const input = document.getElementById(inputId);
+      const note = document.getElementById(noteId);
+      const email = input.value.trim();
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        note.textContent = 'Please enter a valid email.';
+        note.style.color = '#c0392b';
+        track('email_invalid', { form: formId });
+        return;
+      }
+      const list = load();
+      if (list.some(x => x.email === email)) {
+        note.innerHTML = 'You&rsquo;re already on the list.';
+        note.className = 'form-note ok';
+        track('email_duplicate', { form: formId });
+        return;
+      }
+      list.push({ email, ts: new Date().toISOString(), pt: new URLSearchParams(location.search).get('pt') || '-' });
+      save(list);
+      note.innerHTML = 'You&rsquo;re on the list. We&rsquo;ll be in touch.';
+      note.className = 'form-note ok';
+      input.value = '';
+      track('email_submit', { form: formId });
+    });
+  }
+  bind('waitlist', 'email', 'note');
+  bind('waitlist2', 'email2', 'note2');
+
+  document.getElementById('export').addEventListener('click', function () {
+    const list = load();
+    if (!list.length) { alert('No signups yet.'); return; }
+    const csv = 'email,timestamp,pt\n' + list.map(x => [x.email, x.ts, x.pt].map(v => '"' + String(v).replace(/"/g, '""') + '"').join(',')).join('\n');
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv' }));
+    a.download = 'keeplean-signups.csv';
+    a.click();
+    track('csv_export');
+  });
+})();
+</script>
+</body>
+</html>
