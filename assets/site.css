@@ -45,24 +45,6 @@ h1 {
 }
 .lede { font-size: 21px; color: var(--ink-2); line-height: 1.5; margin: 0 auto 36px; max-width: 560px; }
 
-.form-card { max-width: 620px; margin: 0 auto; }
-form { display: flex; gap: 10px; }
-input[type=email] {
-  flex: 1; min-width: 0; height: 52px; padding: 0 16px;
-  border: 1px solid var(--line); border-radius: 12px;
-  font-size: 16px; background: var(--surface); color: var(--ink);
-  outline: none; transition: border-color .18s, background .18s;
-}
-input[type=email]:focus { border-color: var(--accent); background: #fff; }
-button {
-  height: 52px; padding: 0 22px; border: none; border-radius: 12px;
-  background: var(--accent); color: #fff; font-size: 15px; font-weight: 600;
-  cursor: pointer; white-space: nowrap; transition: opacity .18s;
-}
-button:hover { opacity: .88; }
-.form-note { font-size: 12px; color: var(--ink-3); margin-top: 12px; text-align: left; }
-.ok { color: var(--accent); font-weight: 600; }
-
 section { padding: 64px 0; border-top: 1px solid var(--line); }
 h2 {
   font-size: clamp(28px, 4.5vw, 36px); line-height: 1.15; letter-spacing: -0.025em;
@@ -90,9 +72,6 @@ h2 {
 .price-row span { font-size: 15px; color: var(--ink-2); }
 .price-row b { font-size: 18px; font-weight: 600; }
 
-.cta-bottom { text-align: center; padding: 72px 0 60px; }
-.cta-bottom h2 { margin-bottom: 28px; }
-
 footer { border-top: 1px solid var(--line); padding: 28px 24px 40px; text-align: center; color: var(--ink-3); font-size: 12px; }
 footer p { margin: 6px 0; }
 footer a { color: var(--ink-2); text-decoration: none; }
@@ -101,13 +80,6 @@ footer a:hover { color: var(--accent); }
 .lang-links { margin-top: 6px; }
 .lang-links a { color: var(--ink-3); }
 .lang-links a.current { color: var(--accent); font-weight: 600; }
-
-.dev-panel {
-  display: none; max-width: 720px; margin: 0 auto 24px; padding: 14px 16px;
-  background: var(--surface); border-radius: 12px; font-size: 12px; color: var(--ink-2);
-}
-.dev-panel.show { display: block; }
-.dev-panel button { height: 34px; padding: 0 14px; font-size: 12px; margin-top: 10px; }
 
 /* ---------- 法律 / 支持页 ---------- */
 .legal { padding: 56px 0 80px; max-width: 680px; }
@@ -177,8 +149,6 @@ footer a:hover { color: var(--accent); }
 @media (max-width: 560px) {
   .hero { padding: 56px 0 48px; }
   .stats { grid-template-columns: 1fr; }
-  form { flex-direction: column; }
-  button { width: 100%; }
   section { padding: 48px 0; }
   .legal { padding: 40px 0 60px; }
   .contact-card { flex-direction: column; align-items: flex-start; }
