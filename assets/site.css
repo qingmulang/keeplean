@@ -153,7 +153,7 @@ footer a:hover { color: var(--accent); }
 .faq-item h3 { margin: 0 0 8px; font-size: 17px; }
 .faq-item p { margin: 0; }
 
-/* ---------- 单文件多语言法律页（顶部锚点切换，仿萤火虫项目） ---------- */
+/* ---------- 单文件多语言页（顶部锚点切换，仿萤火虫项目） ---------- */
 .lang-nav {
   max-width: 720px; margin: 0 auto; padding: 4px 24px 0;
   display: flex; flex-wrap: wrap; gap: 8px;
@@ -163,11 +163,16 @@ footer a:hover { color: var(--accent); }
   background: var(--surface); padding: 7px 13px; border-radius: 100px;
 }
 .lang-nav a:hover { background: var(--accent-soft); color: var(--accent); }
-.legal .lang { padding: 0; border-top: none; scroll-margin-top: 20px; }
+.lang-nav a.current { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+.lang { scroll-margin-top: 20px; }
+.legal .lang { padding: 0; border-top: none; }
 .legal .lang + .lang {
   border-top: 1px solid var(--line); margin-top: 56px; padding-top: 8px;
 }
 .legal .lang h1 { margin-bottom: 6px; }
+/* 落地页语言区块：内部 section 自带留白，语言之间加一条分隔线 */
+.wrap > .lang { padding: 0; border-top: none; }
+.wrap > .lang + .lang { border-top: 1px solid var(--line); }
 
 @media (max-width: 560px) {
   .hero { padding: 56px 0 48px; }
