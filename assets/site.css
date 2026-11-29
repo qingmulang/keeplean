@@ -146,6 +146,19 @@ footer a:hover { color: var(--accent); }
 .wrap > .lang { padding: 0; border-top: none; }
 .wrap > .lang + .lang { border-top: 1px solid var(--line); }
 
+/* iOS WebKit 字体 fallback 陷阱（privacy/terms 中文 tofu 根因）：
+   -apple-system / system-ui 命中后「不为 CJK 字符继续回退」——设备缺 PingFang 时
+   （部分 iOS 模拟器、旧系统），中文显示成「方框问号」。实测：显式字体名
+   PingFang SC / Hiragino Sans GB / Hiragino Sans / sans-serif 均能正常渲染中文，
+   唯独 -apple-system 打头的字体栈不行。
+   修法：只给中文内容 + 导航中文标签显式 CJK 字体栈；英文等拉丁语种继续用
+   body 的 -apple-system，原生观感不变。真机有 PingFang 时优先用它。 */
+section.lang[lang="zh-CN"],
+.lang-nav a[href="#zh"] {
+  font-family: "PingFang SC", "Hiragino Sans GB", "Hiragino Sans",
+               "Hiragino Mincho Pro", "Microsoft YaHei", sans-serif;
+}
+
 /* 一次只显示一种语言（lang.js 加 .active）。
    无 JS 时不加 .js 类 → 5 种语言全部可见，法律条款不会因脚本失败而消失。 */
 html.js section.lang { display: none; }
