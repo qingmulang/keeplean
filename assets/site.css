@@ -146,6 +146,14 @@ footer a:hover { color: var(--accent); }
 .wrap > .lang { padding: 0; border-top: none; }
 .wrap > .lang + .lang { border-top: 1px solid var(--line); }
 
+/* 一次只显示一种语言（lang.js 加 .active）。
+   无 JS 时不加 .js 类 → 5 种语言全部可见，法律条款不会因脚本失败而消失。 */
+html.js section.lang { display: none; }
+html.js section.lang.active { display: block; }
+/* 只剩一种语言可见时，语言区块之间的分隔线与留白不再需要 */
+html.js .legal .lang + .lang,
+html.js .wrap > .lang + .lang { border-top: none; margin-top: 0; padding-top: 0; }
+
 @media (max-width: 560px) {
   .hero { padding: 56px 0 48px; }
   .stats { grid-template-columns: 1fr; }
